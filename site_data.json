@@ -1,0 +1,175 @@
+{
+  "tagline": "Uncompromising cooling power for Dubai's extreme heat.",
+  "hero_headline": "Elite Central AC & HVAC Solutions in Dubai",
+  "hero_subtext": "Keep your home or business perfectly chilled with Breezy Tech's certified technicians and rapid-response emergency services. Experience flawless climate control backed by a 4.9-star reputation across the UAE.",
+  "about_headline": "Crafting Exceptional HVAC & Central AC Contractor Experiences in Dubai",
+  "about_text": "Breezy Tech HVAC AC Repair delivers top-tier climate control solutions tailored to Dubai's demanding desert climate. Our certified specialists combine advanced diagnostics with prompt, reliable repairs to ensure optimal indoor comfort year-round. We take pride in transparent pricing, elite workmanship, and 24/7 availability for all your cooling needs.",
+  "stats": [
+    {
+      "value": "10+",
+      "label": "Years in HVAC & Central AC Contractor"
+    },
+    {
+      "value": "350+",
+      "label": "Projects Delivered"
+    },
+    {
+      "value": "4.9\u2605",
+      "label": "Client Rating"
+    }
+  ],
+  "estimator_title": "AC Cooling & Repair Cost Calculator",
+  "estimator_base_price": 300,
+  "estimator_unit_label": "Number of AC Units / Zones (1\u201310)",
+  "estimator_addons": [
+    {
+      "label": "Comprehensive Duct Sanitization",
+      "price": 250
+    },
+    {
+      "label": "Emergency Priority Dispatch",
+      "price": 150
+    },
+    {
+      "label": "Annual Maintenance Contract (AMC)",
+      "price": 400
+    }
+  ],
+  "services": [
+    {
+      "title": "Central AC Repair & Diagnostics",
+      "category": "Signature",
+      "price": "From AED 250",
+      "description": "Rapid troubleshooting and precision repair for all major central AC brands. Our experts restore peak cooling efficiency before the heat takes over."
+    },
+    {
+      "title": "HVAC System Installation",
+      "category": "Signature",
+      "price": "Custom Quote",
+      "description": "Seamless installation of high-efficiency central air conditioning systems for villas, apartments, and commercial spaces. Engineered for maximum energy savings in the UAE."
+    },
+    {
+      "title": "Duct Cleaning & Indoor Air Quality",
+      "category": "Full-Service",
+      "price": "From AED 500",
+      "description": "Advanced duct sanitization and mold removal to eliminate dust, allergens, and odors from your indoor air. Breathe cleaner, healthier air every single day."
+    },
+    {
+      "title": "Emergency AC Servicing",
+      "category": "Consultation",
+      "price": "24/7 Rapid Response",
+      "description": "Round-the-clock emergency dispatch for sudden breakdowns during peak summer months. Get professional technician support at your doorstep within hours."
+    }
+  ],
+  "portfolio": [
+    {
+      "title": "Downtown Dubai Penthouse AC Overhaul",
+      "category": "Residential",
+      "image": "https://image.pollinations.ai/prompt/luxury+HVAC+and+Central+AC+Contractor+professional+photography+scene+3?width=1200&height=800&nologo=true"
+    },
+    {
+      "title": "Business Bay Commercial Tower Cooling",
+      "category": "Commercial",
+      "image": "https://image.pollinations.ai/prompt/luxury+HVAC+and+Central+AC+Contractor+professional+photography+scene+4?width=1200&height=800&nologo=true"
+    },
+    {
+      "title": "Palm Jumeirah Villa Central HVAC Setup",
+      "category": "Featured",
+      "image": "https://image.pollinations.ai/prompt/luxury+HVAC+and+Central+AC+Contractor+professional+photography+scene+5?width=1200&height=800&nologo=true"
+    },
+    {
+      "title": "JLT Office Duct Sanitization Project",
+      "category": "Custom",
+      "image": "https://image.pollinations.ai/prompt/luxury+HVAC+and+Central+AC+Contractor+professional+photography+scene+6?width=1200&height=800&nologo=true"
+    }
+  ],
+  "blogs": [
+    {
+      "title": "Why Dubai Summer Destroys AC Units (And How to Prevent It)",
+      "date": "Dec 2026",
+      "read_time": "4 min read",
+      "image": "https://image.pollinations.ai/prompt/luxury+HVAC+and+Central+AC+Contractor+professional+photography+scene+3?width=1200&height=800&nologo=true",
+      "summary": "Discover essential maintenance tips to keep your central AC running smoothly during peak UAE heat.",
+      "body": "Dubai summers place an immense strain on air conditioning systems, often leading to sudden compressor failures and skyrocketing energy bills. Regular filter cleaning, condenser coil washings, and professional check-ups can drastically extend the lifespan of your unit. Implementing a proactive preventative maintenance schedule ensures your home stays comfortably chilled without unexpected breakdowns."
+    },
+    {
+      "title": "Signs Your Central AC Needs Immediate Repair",
+      "date": "Nov 2026",
+      "read_time": "5 min read",
+      "image": "https://image.pollinations.ai/prompt/luxury+HVAC+and+Central+AC+Contractor+professional+photography+scene+4?width=1200&height=800&nologo=true",
+      "summary": "Learn the warning signs of a failing HVAC system before it leaves you sweating in the Dubai heat.",
+      "body": "Weak airflow, lukewarm vents, strange grinding noises, and foul odors are all red flags indicating your central AC requires professional attention. Ignoring these early symptoms often results in much more costly repairs or total system replacement. Contacting a licensed Dubai HVAC technician at the first sign of trouble saves you time, money, and discomfort."
+    },
+    {
+      "title": "The Benefits of Annual HVAC Maintenance Contracts in the UAE",
+      "date": "Oct 2026",
+      "read_time": "3 min read",
+      "image": "https://image.pollinations.ai/prompt/luxury+HVAC+and+Central+AC+Contractor+professional+photography+scene+5?width=1200&height=800&nologo=true",
+      "summary": "Why signing an AMC with a trusted contractor guarantees uninterrupted indoor comfort.",
+      "body": "An Annual Maintenance Contract (AMC) takes the guesswork out of home climate management by scheduling regular tune-ups and priority emergency visits. Homeowners enjoy lower electricity bills, improved indoor air quality, and peace of mind knowing certified experts are maintaining their systems. Partnering with Breezy Tech ensures your investment is protected all year round."
+    }
+  ],
+  "careers": [
+    {
+      "role": "Senior Central AC Technician",
+      "type": "Full-Time",
+      "location": "Dubai",
+      "pay": "Competitive",
+      "summary": "Looking for an experienced HVAC technician with hands-on expertise in central AC diagnostics and repair."
+    },
+    {
+      "role": "HVAC Project Coordinator",
+      "type": "Full-Time",
+      "location": "Dubai",
+      "pay": "Competitive",
+      "summary": "Manage client schedules, dispatch field teams, and oversee commercial and residential installation projects."
+    }
+  ],
+  "testimonials": [
+    {
+      "author": "Tariq Al-Mansoor",
+      "role": "Dubai Villa Owner",
+      "quote": "Breezy Tech saved us during a brutal August heatwave when our main chiller stopped working. Their team arrived within an hour and had us fully cooled down in no time."
+    },
+    {
+      "author": "Fiona Gallagher",
+      "role": "Commercial Property Manager",
+      "quote": "Their annual maintenance contract is worth every fils. Professional, punctual, and transparent with pricing every single time."
+    },
+    {
+      "author": "Rashid Khan",
+      "role": "Downtown Dubai Resident",
+      "quote": "The duct cleaning service made an unbelievable difference to the air quality in our apartment. Highly recommend Breezy Tech to anyone in Dubai!"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does your HVAC & Central AC Contractor consultation process work?",
+      "a": "We begin with a thorough on-site inspection of your current setup to diagnose any efficiency drops or mechanical issues. Following the assessment, we provide a transparent, upfront quote detailing the recommended repairs or maintenance."
+    },
+    {
+      "q": "What is the typical timeline for a project?",
+      "a": "Standard AC repairs and servicing are usually completed within a few hours on the same day. Full HVAC system installations or major commercial overhauls typically take 1 to 3 days depending on the property scale."
+    },
+    {
+      "q": "Do you serve all of Dubai?",
+      "a": "Yes, our mobile response units cover all areas of Dubai, including Downtown, Dubai Marina, Palm Jumeirah, JVC, Arabian Ranches, and surrounding communities 24/7."
+    }
+  ],
+  "business_name": "Breezy Tech HVAC AC Repair in Dubai",
+  "category": "HVAC & Central AC Contractor",
+  "phone": "+971 50 950 7072",
+  "email": "info@breezytechhvac.com",
+  "address": "Dubai, United Arab Emirates",
+  "hero_image": "https://image.pollinations.ai/prompt/luxury+HVAC+and+Central+AC+Contractor+professional+photography+scene+1?width=1200&height=800&nologo=true",
+  "about_image": "https://image.pollinations.ai/prompt/luxury+HVAC+and+Central+AC+Contractor+professional+photography+scene+2?width=1200&height=800&nologo=true",
+  "archetype": "bold_trades",
+  "hero_variant": "editorial_overlay",
+  "palette": {
+    "bg": "#f8fafc",
+    "surface": "#ffffff",
+    "primary": "#0f172a",
+    "accent": "#2563eb",
+    "hero_dark": true
+  }
+}
